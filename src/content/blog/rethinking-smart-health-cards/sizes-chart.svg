@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" aria-label="Log-scale byte comparison from minified FHIR JSON to raw DEFLATE to SHC2 WebAssembly card across eight clinical domains">
+  <rect width="880" height="580" rx="10" fill="#fbfbfa" stroke="#e2e8f0" stroke-width="1.2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <text x="20" y="28" font-size="16" font-weight="700" fill="#0f172a">Card Size vs. Raw DEFLATE and Minified FHIR JSON (log scale)</text>
+    <g font-size="12" fill="#475569">
+      <circle cx="26" cy="48" r="5" fill="#0f766e"/><text x="36" y="52">SHC2 card</text>
+      <circle cx="128" cy="48" r="5" fill="#94a3b8"/><text x="138" y="52">Raw DEFLATE (SHC 1.x style)</text>
+      <circle cx="326" cy="48" r="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/><text x="336" y="52">Minified FHIR JSON</text>
+    </g>
+    <line x1="271.2" y1="94" x2="271.2" y2="516" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="271.2" y="536" text-anchor="middle" font-size="11.5" fill="#64748b">100 B</text>
+    <line x1="375.7" y1="94" x2="375.7" y2="516" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="375.7" y="536" text-anchor="middle" font-size="11.5" fill="#64748b">1 KB</text>
+    <line x1="480.2" y1="94" x2="480.2" y2="516" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="480.2" y="536" text-anchor="middle" font-size="11.5" fill="#64748b">10 KB</text>
+    <line x1="584.7" y1="94" x2="584.7" y2="516" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="584.7" y="536" text-anchor="middle" font-size="11.5" fill="#64748b">100 KB</text>
+    <line x1="689.1" y1="94" x2="689.1" y2="516" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="689.1" y="536" text-anchor="middle" font-size="11.5" fill="#64748b">1 MB</text>
+    <line x1="373.4" y1="92" x2="373.4" y2="520" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="369.4" y="90" text-anchor="end" font-size="10.5" font-weight="600" fill="#64748b">V22-L (952 B)</text>
+    <line x1="407.2" y1="92" x2="407.2" y2="520" stroke="#b45309" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="407.2" y="75" text-anchor="middle" font-size="10.5" font-weight="600" fill="#b45309">V33-L (2 KB)</text>
+    <line x1="423.7" y1="92" x2="423.7" y2="520" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="427.7" y="90" text-anchor="start" font-size="10.5" font-weight="600" fill="#b91c1c">V40-L max (2.9 KB)</text>
+    <text x="20" y="123" font-size="13" font-weight="600" fill="#0f172a">Pharmacogenomics (14 genes)</text>
+    <text x="20" y="139" font-size="11" fill="#64748b">16 drug alerts · Version 8-L</text>
+    <line x1="278.3" y1="126" x2="557.3" y2="126" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="278.3" y1="126" x2="439.3" y2="126" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="557.3" cy="126" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="439.3" cy="126" r="5.5" fill="#94a3b8"/>
+    <circle cx="278.3" cy="126" r="6.5" fill="#0f766e"/>
+    <text x="268.3" y="130" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#fbfbfa" stroke-width="4" stroke-linejoin="round">117 B</text>
+    <text x="567.3" y="130" font-size="11" fill="#475569">55 KB (467×)</text>
+    <rect x="12" y="152" width="856" height="52" rx="4" fill="#f1f5f9" opacity="0.55"/>
+    <text x="20" y="175" font-size="13" font-weight="600" fill="#0f172a">Pediatric growth chart (0–18y)</text>
+    <text x="20" y="191" font-size="11" fill="#64748b">30 visits · Version 11-L</text>
+    <line x1="314.2" y1="178" x2="568.0" y2="178" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="314.2" y1="178" x2="419.7" y2="178" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="568.0" cy="178" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="419.7" cy="178" r="5.5" fill="#94a3b8"/>
+    <circle cx="314.2" cy="178" r="6.5" fill="#0f766e"/>
+    <text x="304.2" y="182" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#f6f8fa" stroke-width="4" stroke-linejoin="round">258 B</text>
+    <text x="578.0" y="182" font-size="11" fill="#475569">69 KB (269×)</text>
+    <text x="20" y="227" font-size="13" font-weight="600" fill="#0f172a">1-year menstrual cycle log</text>
+    <text x="20" y="243" font-size="11" fill="#64748b">694 FHIR resources · Version 13-L</text>
+    <line x1="328.5" y1="230" x2="628.2" y2="230" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="328.5" y1="230" x2="463.4" y2="230" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="628.2" cy="230" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="463.4" cy="230" r="5.5" fill="#94a3b8"/>
+    <circle cx="328.5" cy="230" r="6.5" fill="#0f766e"/>
+    <text x="318.5" y="234" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#fbfbfa" stroke-width="4" stroke-linejoin="round">354 B</text>
+    <text x="638.2" y="234" font-size="11" fill="#475569">261 KB (738×)</text>
+    <rect x="12" y="256" width="856" height="52" rx="4" fill="#f1f5f9" opacity="0.55"/>
+    <text x="20" y="279" font-size="13" font-weight="600" fill="#0f172a">Dental &amp; perio chart (32 teeth)</text>
+    <text x="20" y="295" font-size="11" fill="#64748b">192 probing sites · Version 15-L</text>
+    <line x1="338.5" y1="282" x2="617.3" y2="282" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="338.5" y1="282" x2="452.6" y2="282" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="617.3" cy="282" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="452.6" cy="282" r="5.5" fill="#94a3b8"/>
+    <circle cx="338.5" cy="282" r="6.5" fill="#0f766e"/>
+    <text x="328.5" y="286" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#f6f8fa" stroke-width="4" stroke-linejoin="round">441 B</text>
+    <text x="627.3" y="286" font-size="11" fill="#475569">205 KB (466×)</text>
+    <text x="20" y="331" font-size="13" font-weight="600" fill="#0f172a">42-dose childhood vaccines (generic)</text>
+    <text x="20" y="347" font-size="11" fill="#64748b">no custom codec · Version 17-L</text>
+    <line x1="350.2" y1="334" x2="511.4" y2="334" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="350.2" y1="334" x2="394.4" y2="334" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="511.4" cy="334" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="394.4" cy="334" r="5.5" fill="#94a3b8"/>
+    <circle cx="350.2" cy="334" r="6.5" fill="#0f766e"/>
+    <text x="340.2" y="338" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#fbfbfa" stroke-width="4" stroke-linejoin="round">571 B</text>
+    <text x="521.4" y="338" font-size="11" fill="#475569">20 KB (35×)</text>
+    <rect x="12" y="360" width="856" height="52" rx="4" fill="#f1f5f9" opacity="0.55"/>
+    <text x="20" y="383" font-size="13" font-weight="600" fill="#0f172a">US polypharmacy IPS summary</text>
+    <text x="20" y="399" font-size="11" fill="#64748b">732k termpack · Version 19-L</text>
+    <line x1="358.2" y1="386" x2="530.2" y2="386" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="358.2" y1="386" x2="439.3" y2="386" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="530.2" cy="386" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="439.3" cy="386" r="5.5" fill="#94a3b8"/>
+    <circle cx="358.2" cy="386" r="6.5" fill="#0f766e"/>
+    <text x="348.2" y="390" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#f6f8fa" stroke-width="4" stroke-linejoin="round">680 B</text>
+    <text x="540.2" y="390" font-size="11" fill="#475569">30 KB (44×)</text>
+    <text x="20" y="435" font-size="13" font-weight="600" fill="#0f172a">10-second ECG waveform (AFib)</text>
+    <text x="20" y="451" font-size="11" fill="#64748b">diagnostic strip · Version 32-L</text>
+    <line x1="402.1" y1="438" x2="501.4" y2="438" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="402.1" y1="438" x2="440.2" y2="438" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="501.4" cy="438" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="440.2" cy="438" r="5.5" fill="#94a3b8"/>
+    <circle cx="402.1" cy="438" r="6.5" fill="#0f766e"/>
+    <text x="392.1" y="442" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#fbfbfa" stroke-width="4" stroke-linejoin="round">1,789 B</text>
+    <text x="511.4" y="442" font-size="11" fill="#475569">16 KB (9×)</text>
+    <rect x="12" y="464" width="856" height="52" rx="4" fill="#f1f5f9" opacity="0.55"/>
+    <text x="20" y="487" font-size="13" font-weight="600" fill="#0f172a">14-day CGM (4,000+ readings)</text>
+    <text x="20" y="503" font-size="11" fill="#64748b">2.75 MB FHIR JSON · Version 33-L</text>
+    <line x1="405.9" y1="490" x2="735.1" y2="490" stroke="#cbd5e1" stroke-width="2.5"/>
+    <line x1="405.9" y1="490" x2="552.9" y2="490" stroke="#0f766e" stroke-width="2.5" opacity="0.45"/>
+    <circle cx="735.1" cy="490" r="5.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+    <circle cx="552.9" cy="490" r="5.5" fill="#94a3b8"/>
+    <circle cx="405.9" cy="490" r="6.5" fill="#0f766e"/>
+    <text x="395.9" y="494" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e" paint-order="stroke" stroke="#f6f8fa" stroke-width="4" stroke-linejoin="round">1,947 B</text>
+    <text x="745.1" y="494" font-size="11" fill="#475569">2.75 MB (1414×)</text>
+    <text x="20" y="566" font-size="11" fill="#64748b">Measured from live compiled codecs in measurements/codecs.json (viewer-prefixed QR capacity at error-correction level L).</text>
+  </g>
+</svg>
