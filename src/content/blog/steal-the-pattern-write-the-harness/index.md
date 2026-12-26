@@ -13,13 +13,15 @@ banner: ./banner.png
 .stp .stp-diagram { clear: both; margin: 1.6rem 0; text-align: center; }
 .stp .stp-diagram img { display: block; width: 100%; max-width: 580px; margin: 0 auto; border-radius: 12px; }
 .stp .stp-phone { width: min(74%, 230px); margin: 1.5rem auto; text-align: center; }
-.stp .stp-phone p { margin: 0; }
-.stp .stp-phone img {
+.stp .stp-phone p, .stp .stp-fold p { margin: 0; }
+.stp .stp-phone img, .stp .stp-fold img {
   display: block; width: 100%; margin: 0 auto 0.65rem;
   border-radius: 26px; border: 6px solid #182426;
   box-shadow: 0 0 0 2px #77817b, 0 8px 20px rgba(21, 51, 43, 0.18);
 }
-.stp .stp-phone em { display: block; font-size: 0.85rem; line-height: 1.4; color: var(--muted); font-style: normal; }
+.stp .stp-fold { clear: both; width: min(94%, 560px); margin: 1.6rem auto; text-align: center; }
+.stp .stp-fold img { border-radius: 22px; }
+.stp .stp-phone em, .stp .stp-fold em { display: block; font-size: 0.85rem; line-height: 1.4; color: var(--muted); font-style: normal; }
 .stp blockquote { clear: both; background: var(--tint); border-left: 3px solid var(--accent); padding: 0.9rem 1.2rem; border-radius: 0 6px 6px 0; font-style: normal; color: var(--ink); }
 .stp blockquote p:first-child { margin-top: 0; }
 .stp blockquote ul { margin: 0.45rem 0 0; }
@@ -67,13 +69,21 @@ I give the display its own power and lock behavior with `FLAG_OWN_DISPLAY_GROUP`
 
 A mirror called `helm-view` feeds a live `TextureView` in the chat. If I accidentally open a task Helm is driving, `watchOwner()` spots it on my main screen, moves it back and opens the preview for me.
 
+<div class="stp-fold">
+
+![Helm unfolded, with the chat on the left and a live embedded Google Docs window on the right showing the Whole Foods shopping guide and Open on phone button.](./shot-live-preview.jpg)
+
+*Helm driving Google Docs in its off-screen display, mirrored live beside the chat with **Open on phone** below.*
+
+</div>
+
 I deliberately left out `DESTROY_CONTENT_ON_REMOVAL`. At the end of a run, the screen disappears and its tasks slide into the back of Recents. When I reply later, `takeBack()` can find a background task for that package and move it onto a fresh display.
 
 <div class="stp-phone">
 
 ![Helm shows a timed-out field lookup above a black preview.](./shot-flag-secure.jpg)
 
-*Amazon Whole Foods, ten seconds into a search for a location field.*
+*Then `FLAG_SECURE` hits: Amazon Whole Foods, ten seconds into a search for a location field, with the preview gone black.*
 
 </div>
 
