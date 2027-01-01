@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-labelledby="ml-title ml-desc">
+<title id="ml-title">The metaloop: real errands improve the harness</title>
+<desc id="ml-desc">A four-step clockwise cycle. On my phone, in Helm, a real errand runs. Its trace crosses to a Linux desktop over the remote link in Layer, where an outside agent reads it, then diagnoses and I steer. The fix ships back to the phone as an APK install, ready for the next errand.</desc>
+<style>
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:11px;font-weight:500;fill:#153837}
+.title{font-size:17px;font-weight:700}
+.head{font-size:14px;font-weight:650}
+.zone{font-size:10px;font-weight:600;letter-spacing:.8px;fill:#84401e}
+.edge{font-weight:600}
+.strong{font-weight:700}
+.light{fill:#ffffff}
+.mid{text-anchor:middle}
+.arrow{fill:none;stroke:#507570;stroke-width:1.6}
+.divider{fill:none;stroke:#507570;stroke-width:1.2;stroke-dasharray:3 4}
+</style>
+<defs>
+<marker id="ml-arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#507570"/></marker>
+</defs>
+
+<rect width="640" height="340" rx="12" fill="#eef3eb"/>
+<text class="title" x="20" y="29">The metaloop</text>
+<text x="20" y="46">Every real errand leaves a full trace that improves the next run</text>
+
+<!-- Boundary, broken where the two labeled arrows cross -->
+<path class="divider" d="M320 60V92M320 124V214M320 246V274"/>
+<text class="zone mid" x="135" y="73">MY PHONE (HELM)</text>
+<text class="zone mid" x="505" y="73">LINUX DESKTOP (OUTSIDE AGENT)</text>
+
+<!-- 1 -->
+<rect x="20" y="82" width="230" height="66" rx="8" fill="#00665d"/>
+<text class="head light mid" x="135" y="111">1. Real errand</text>
+<text class="light mid" x="135" y="130">Instacart, rides, flights, phone calls</text>
+
+<!-- 2 -->
+<rect x="390" y="82" width="230" height="66" rx="8" fill="#173637"/>
+<text class="head light mid" x="505" y="111">2. Read the trace</text>
+<text class="light mid" x="505" y="130">Every screen, tool call, wait &amp; timing</text>
+
+<!-- 3 -->
+<rect x="390" y="204" width="230" height="66" rx="8" fill="#ffe4cc" stroke="#d59774"/>
+<text class="head mid" x="505" y="226">3. Diagnose &amp; steer</text>
+<text class="mid" x="505" y="243">Antigravity + Gemini / Astra / Opus</text>
+<text class="mid" x="505" y="258">I decide what generalizes</text>
+
+<!-- 4 -->
+<rect x="20" y="204" width="230" height="66" rx="8" fill="#fffef9" stroke="#b6cdc4"/>
+<path d="M28 204H25V270H28A8 8 0 0 1 20 262V212A8 8 0 0 1 28 204Z" fill="#00665d"/>
+<text class="head mid" x="135" y="226">4. Ship to phone</text>
+<text class="mid" x="135" y="243">Code, primitive, or skill</text>
+<text class="mid" x="135" y="258">Test, build, install</text>
+
+<!-- Cycle -->
+<path class="arrow" d="M253 115H385" marker-end="url(#ml-arrow)"/>
+<text class="edge mid" x="320" y="106">Remote link in Layer</text>
+<path class="arrow" d="M505 151V199" marker-end="url(#ml-arrow)"/>
+<path class="arrow" d="M387 237H255" marker-end="url(#ml-arrow)"/>
+<text class="edge mid" x="320" y="228">APK install</text>
+<path class="arrow" d="M135 201V153" marker-end="url(#ml-arrow)"/>
+<text class="edge" x="147" y="180">Next errand</text>
+
+<!-- Example -->
+<rect x="20" y="288" width="600" height="32" rx="8" fill="#fffef9" stroke="#b6cdc4"/>
+<text class="mid" x="320" y="308"><tspan class="strong">Jan 1 example:</tspan><tspan dx="8">12:03 Question → 12:05 Design wait primitive → 12:18 Installed on phone (15 min)</tspan></text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" role="img" aria-labelledby="vc-title vc-desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#153837">
+  <title id="vc-title">How Helm places a call from my number</title>
+  <desc id="vc-desc">Chat proposes a call, I approve it on a card, my cellular line dials, and live call audio runs. During the call I can follow the transcript, whisper guidance, or take over at any time.</desc>
+  <defs>
+    <marker id="vc-arrow" viewBox="0 0 8 8" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#507570"/></marker>
+  </defs>
+
+  <rect width="640" height="270" rx="12" fill="#eef3eb"/>
+
+  <text x="20" y="32" font-size="16" font-weight="700">Calling from my own phone number</text>
+  <text x="20" y="50" font-size="12">Every call starts with a tap and stays under my control</text>
+
+  <!-- Stages: 132 wide, 24 apart -->
+  <g stroke-width="1">
+    <rect x="20" y="66" width="132" height="96" rx="8" fill="#fffef9" stroke="#b6cdc4"/>
+    <rect x="176" y="66" width="132" height="96" rx="8" fill="#ffe4cc" stroke="#d59774"/>
+    <rect x="332" y="66" width="132" height="96" rx="8" fill="#00665d"/>
+    <rect x="488" y="66" width="132" height="96" rx="8" fill="#173637"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="86" y="107" font-size="13" font-weight="600">Chat proposes call</text>
+    <text x="86" y="125">Goal, shared facts,</text>
+    <text x="86" y="139">voice choice</text>
+
+    <text x="242" y="91" font-size="10" font-weight="600" letter-spacing=".8" fill="#84401e">I APPROVE</text>
+    <text x="242" y="110" font-size="13" font-weight="600">Approval card</text>
+    <text x="242" y="128">Tap Approve &amp; dial</text>
+    <text x="242" y="142">(never automatic)</text>
+
+    <g fill="#ffffff">
+      <text x="398" y="107" font-size="13" font-weight="600">My cellular line</text>
+      <text x="398" y="125">Calls from my own</text>
+      <text x="398" y="139">phone number</text>
+
+      <text x="554" y="100" font-size="13" font-weight="600">Live call audio</text>
+      <text x="554" y="118">On-device voice</text>
+      <text x="554" y="132">or live model ·</text>
+      <text x="554" y="146">live transcript</text>
+    </g>
+  </g>
+
+  <!-- Owner control during the call -->
+  <rect x="176" y="186" width="444" height="70" rx="10" fill="none" stroke="#507570" stroke-dasharray="3 4"/>
+  <text x="20" y="218" font-size="10" font-weight="600" letter-spacing=".8" fill="#84401e">DURING THE CALL</text>
+  <text x="20" y="235" font-size="13" font-weight="600">I stay in control</text>
+
+  <g fill="#fffef9" stroke="#b6cdc4" stroke-width="1">
+    <rect x="186" y="194" width="206" height="54" rx="8"/>
+    <rect x="404" y="194" width="206" height="54" rx="8"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="289" y="218" font-size="13" font-weight="600">Live transcript &amp; notes</text>
+    <text x="289" y="235">Whisper guidance mid-call</text>
+    <text x="507" y="212" font-size="13" font-weight="600">Take over anytime</text>
+    <text x="507" y="227">My mic goes live immediately;</text>
+    <text x="507" y="240">agent goes quiet</text>
+  </g>
+
+  <!-- Arrows: tips stop 2px short of each card edge -->
+  <g fill="none" stroke="#507570" stroke-width="1.5">
+    <path d="M154 114H173" marker-end="url(#vc-arrow)"/>
+    <path d="M310 114H329" marker-end="url(#vc-arrow)"/>
+    <path d="M466 114H485" marker-end="url(#vc-arrow)"/>
+    <path d="M554 165V183" marker-start="url(#vc-arrow)" marker-end="url(#vc-arrow)"/>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img" aria-labelledby="ul-title ul-desc" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <title id="ul-title">Dunedin to Sarasota: UberX and Lyft Standard quotes at 11 departure times</title>
+  <desc id="ul-desc">Line chart of December 27 advance quotes every half hour from noon to 5 PM. UberX rises from $76.95 to $85.93 and is cheaper at every time except 4:30 PM, when Lyft is 2 cents less. At 1 PM, the booked time, UberX was $78.94 and Lyft Standard was $96.98.</desc>
+
+  <!-- Scales: x = 74 + 44 * half-hour index; y = 282 - 7 * (price - 75) -->
+  <rect width="640" height="330" rx="12" fill="#eef3eb"/>
+  <text x="16" y="28" font-size="16" font-weight="700" fill="#153837">Dunedin to Sarasota: 11 departure slots checked off-screen</text>
+  <text x="16" y="47" font-size="12" fill="#465d5a">Dec 27 advance quotes · UberX cheaper at 10 of 11 times · 12-minute run</text>
+
+  <rect x="50" y="60" width="574" height="234" rx="8" fill="#fffef9" stroke="#b6cdc4"/>
+
+  <!-- Booked slot band -->
+  <rect x="140" y="60.5" width="44" height="233" fill="#ffe4cc" fill-opacity="0.55"/>
+
+  <!-- Gridlines every $5 -->
+  <path d="M58 282H518M58 247H518M58 212H518M58 177H518M58 142H518M58 107H518M58 72H518" stroke="#d5e2dc" fill="none"/>
+  <g font-size="11" fill="#465d5a" text-anchor="end" style="font-variant-numeric: tabular-nums">
+    <text x="44" y="286">$75</text>
+    <text x="44" y="251">$80</text>
+    <text x="44" y="216">$85</text>
+    <text x="44" y="181">$90</text>
+    <text x="44" y="146">$95</text>
+    <text x="44" y="111">$100</text>
+    <text x="44" y="76">$105</text>
+  </g>
+
+  <!-- Time axis: long ticks on the hour, short ticks on the half hour -->
+  <path d="M74 294v6M162 294v6M250 294v6M338 294v6M426 294v6M514 294v6" stroke="#465d5a" fill="none"/>
+  <path d="M118 294v3M206 294v3M294 294v3M382 294v3M470 294v3" stroke="#465d5a" stroke-opacity="0.6" fill="none"/>
+  <g font-size="11" fill="#465d5a" text-anchor="middle">
+    <text x="74" y="314">12p</text>
+    <text x="162" y="314" font-weight="700" fill="#84401e">1p</text>
+    <text x="250" y="314">2p</text>
+    <text x="338" y="314">3p</text>
+    <text x="426" y="314">4p</text>
+    <text x="514" y="314">5p</text>
+  </g>
+
+  <!-- Gap between the two quotes -->
+  <path d="M74 156.49L118 128.28L162 128.14L206 107.49L250 107.42L294 184.07L338 184.14L382 198.42L426 198.49L470 212.5L514 149.21L514 205.49L470 212.5L426 219.35L382 226.35L338 233.28L294 233.35L250 240.42L206 247.49L162 254.42L118 261.35L74 268.35Z" fill="#00665d" fill-opacity="0.08"/>
+
+  <!-- Series -->
+  <g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <polyline stroke="#b44b22" points="74,156.49 118,128.28 162,128.14 206,107.49 250,107.42 294,184.07 338,184.14 382,198.42 426,198.49 470,212.56 514,149.21"/>
+    <polyline stroke="#00665d" points="74,268.35 118,261.35 162,254.42 206,247.49 250,240.42 294,233.35 338,233.28 382,226.35 426,219.35 470,212.42 514,205.49"/>
+  </g>
+  <g fill="#b44b22">
+    <circle cx="74" cy="156.49" r="3.5"/>
+    <circle cx="118" cy="128.28" r="3.5"/>
+    <circle cx="206" cy="107.49" r="3.5"/>
+    <circle cx="250" cy="107.42" r="3.5"/>
+    <circle cx="294" cy="184.07" r="3.5"/>
+    <circle cx="338" cy="184.14" r="3.5"/>
+    <circle cx="382" cy="198.42" r="3.5"/>
+    <circle cx="426" cy="198.49" r="3.5"/>
+    <circle cx="514" cy="149.21" r="3.5"/>
+  </g>
+  <g fill="#00665d">
+    <circle cx="74" cy="268.35" r="3.5"/>
+    <circle cx="118" cy="261.35" r="3.5"/>
+    <circle cx="206" cy="247.49" r="3.5"/>
+    <circle cx="250" cy="240.42" r="3.5"/>
+    <circle cx="294" cy="233.35" r="3.5"/>
+    <circle cx="338" cy="233.28" r="3.5"/>
+    <circle cx="382" cy="226.35" r="3.5"/>
+    <circle cx="426" cy="219.35" r="3.5"/>
+    <circle cx="514" cy="205.49" r="3.5"/>
+  </g>
+  <!-- 4:30: the two quotes are 2 cents apart, so the dots coincide; split one dot -->
+  <path d="M470 208.99a3.5 3.5 0 0 0 0 7z" fill="#00665d"/>
+  <path d="M470 208.99a3.5 3.5 0 0 1 0 7z" fill="#b44b22"/>
+  <text x="470" y="240" font-size="10" fill="#465d5a" text-anchor="middle">Lyft cheaper by 2¢ (1 of 11)</text>
+
+  <!-- Booked slot: 1:00 PM -->
+  <path d="M162 135V172M162 210V247" stroke="#d59774" fill="none"/>
+  <circle cx="162" cy="128.14" r="5.5" fill="#fffef9" stroke="#b44b22" stroke-width="2.5"/>
+  <circle cx="162" cy="254.42" r="5.5" fill="#fffef9" stroke="#00665d" stroke-width="2.5"/>
+  <rect x="70" y="172" width="184" height="38" rx="6" fill="#ffe4cc" stroke="#d59774"/>
+  <g fill="#84401e" text-anchor="middle">
+    <text x="162" y="187" font-size="10.5">Booked UberX for 1:00 PM</text>
+    <text x="162" y="203" font-size="12" font-weight="700" style="font-variant-numeric: tabular-nums">$78.94 vs $96.98 (−$18.04)</text>
+  </g>
+
+  <!-- Direct series labels -->
+  <g font-size="12" font-weight="700">
+    <text x="525" y="153.5" fill="#b44b22">Lyft Standard</text>
+    <text x="525" y="209.5" fill="#00665d">UberX</text>
+  </g>
+</svg>
