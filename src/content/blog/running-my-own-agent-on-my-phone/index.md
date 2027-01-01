@@ -5,6 +5,7 @@ date: 2027-01-01T12:00:00
 added_at: 2027-01-01
 slug: running-my-own-agent-on-my-phone
 banner: ./banner.png
+supersedes_linkedin: "https://www.linkedin.com/pulse/running-my-own-agent-phone-josh-mandel-md-l435c"
 ---
 
 <style>
