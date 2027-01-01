@@ -4,6 +4,7 @@ subtitle: "I built an Android agent for my own phone, use it for real errands, a
 date: 2027-01-01T12:00:00
 added_at: 2027-01-01
 slug: running-my-own-agent-on-my-phone
+banner: ./banner.png
 ---
 
 <style>
