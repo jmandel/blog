@@ -58,7 +58,7 @@ Between December 31 and January 1, I gave it a seven-item grocery list for my us
 
 The next morning, it tracked the shopper and took extra scallions when chives were out. When an extra yogurt arrived despite my having asked to leave it out, Helm opened Instacart’s support chat off-screen, explained the problem to a person, and got a $7.91 refund. One thread ran from my recipe box to a person shopping in a store—and on to customer support.
 
-On December 30, Helm checked my family in for a flight, inspected all three boarding passes, and warned me that mine lacked TSA PreCheck even though my traveler number was on file. That gave me a day to handle it at the counter. The next day, I asked it to find a birthday text from my brother for our daughter. It was in Google Chat rather than my texts; Helm quoted it and found the video.
+On December 30, Helm checked my family in for a flight, inspected all three boarding passes, and warned me that mine lacked TSA PreCheck even though my traveler number was on file. That gave me a day to handle it at the counter. The next day, I couldn’t remember where my brother had sent a birthday greeting for our daughter. Helm searched across half a dozen messaging apps, found it in Google Chat, quoted it, and pulled up the video.
 
 ## Built for the phone I carry
 
